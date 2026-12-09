@@ -1,5 +1,14 @@
 const POSTS = [
   {
+    slug: 'practice-runs',
+    title: 'Practice on an Example First: Six Tutorials Inside GrantOtter',
+    date: 'December 9, 2026',
+    tag: 'NEW',
+    readTime: '3 min read',
+    excerpt: 'You don’t want to try a new tool on your real proposal three weeks before a deadline. GrantOtter now has six tutorials, each a practice run: the real screen, an invented researcher’s project, one step at a time. You press the real buttons, the replies are real recorded replies, and nothing is sent or saved.',
+    content: () => <PostContent_011 />,
+  },
+  {
     slug: 'deep-draft-review-revise',
     title: 'Deep Draft, Deep Review, Deep Revise: The In-Depth Pass for Your Science Documents',
     date: 'November 9, 2026',
@@ -963,6 +972,13 @@ function postStyles() {
       <p style={caption}>"An example in the app’s own layout. The people, the project and the text are invented."</p>
     </div>
   );
+  const shot = (src, alt, text, maxWidth) => (
+    <div style={{ margin: '32px 0' }}>
+      <img src={src} alt={alt} loading="lazy"
+           style={{ width: '100%', maxWidth: maxWidth || 'none', display: 'block', margin: '0 auto', border: '1px solid var(--line-2)' }} />
+      <p style={caption}>"{text}"</p>
+    </div>
+  );
   const ending = (
     <div style={{ borderTop: '1px solid var(--line)', paddingTop: 32, textAlign: 'center', display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
       <a href="#tutorial" className="btn btn-ghost" style={{ display: 'inline-block' }}>
@@ -973,7 +989,72 @@ function postStyles() {
       </a>
     </div>
   );
-  return { para, lead, h2, link, list, panel, clip, ending };
+  return { para, lead, h2, link, list, panel, clip, shot, ending };
+}
+
+function PostContent_011() {
+  const { para, lead, h2, link, list, shot, ending } = postStyles();
+  return (
+    <>
+      <p style={lead}>
+        A new tool for something as high-stakes as a grant application is hard to try. You don't want to experiment on your real proposal three weeks before a deadline, and a feature list doesn't tell you what it is like to use. So the trial never happens, or it happens on the real thing, with the real deadline watching.
+      </p>
+      <p style={{ ...para, margin: '0 0 32px' }}>
+        GrantOtter now has six tutorials, and each one is a <strong>practice run</strong>: the real GrantOtter screen, on an invented researcher's account, taken one step at a time. You press the real buttons, the replies are real replies that were recorded, and nothing you do there is sent or saved.
+      </p>
+
+      {shot('media/v2_tutorial_list.png', 'The Tutorials page in GrantOtter: six practice runs, each with its minutes, one line and a Start button', 'The Tutorials page: six short practice runs, each with a Start button.', 480)}
+
+      <h2 style={h2}>The real screen, on an example</h2>
+      <p style={para}>
+        A practice run is not a video tour or a slideshow: it is the screen you would use anyway, with an example project in it. The example researcher, Dr. Maren Tolvey, is an Assistant Professor of Epidemiology at Example University who studies hypertension care in community clinics. She and her university are invented.
+      </p>
+      <p style={para}>
+        At each step the screen dims except for the one thing the step is about, which gets an orange outline, and a small card beside it says what to press and why. <strong>Skip step</strong> and <strong>End tutorial</strong> let you move on or stop whenever you like.
+      </p>
+      {shot('media/v2_tutorial_step.png', 'A step of the Getting started practice run: the example researcher’s message and CV in the chat box under an orange outline, with the step card beside it', 'Getting started, step 6: the message and the CV are already in the chat box, under the orange outline.', 600)}
+      <p style={para}>
+        You don't type: the message is already written for you, and the chat box says "Typing is off in the practice run." You press <strong>Send</strong>, a suggested-reply chip or a button in the Dashboard, and a real reply streams in, recorded from a real session on the example project, so the card can be honest about time: "It took about 2 minutes when this was recorded; here it plays in seconds." The next card then points at the result: the research card, the matches in the Feed, the checklist, the draft.
+      </p>
+      <p style={para}>
+        Nothing is sent or saved. The invite in Share a project goes to nobody, the comment you add exists only in the practice run, and your own account, projects and documents are not touched.
+      </p>
+
+      <h2 style={h2}>Six runs, the whole workflow</h2>
+      <p style={para}>
+        Together they go from a first profile to a reviewed, revised and shared draft, about 3 to 5 minutes each.
+      </p>
+      {list('The six practice runs', [
+        ['Getting started · about 5 min', 'The screen, your profile, your first grant search and your first project.'],
+        ['Work on a project · about 3 min', 'Read the grant, set a deadline, build the checklist.'],
+        ['Draft with GrantOtter · about 3 min', 'Brainstorm concepts and write a first draft of your Specific Aims.'],
+        ['Review and revise · about 4 min', 'Have the draft reviewed, revise it, comment on it, and resolve comments with GrantOtter.'],
+        ['Share a project · about 3 min', 'Invite a collaborator and work on the same draft.'],
+        ['Go deeper · about 4 min', 'The in-depth draft, the deep review, its comments on your draft and the in-depth revision.'],
+      ])}
+
+      <h2 style={h2}>One step up close: a comment in the margin</h2>
+      <p style={para}>
+        In Review and revise, step 4 is about commenting on a document yourself. A sentence of Maren's draft is already selected, and under it sits the bar that appears when you select text: <strong>Comment</strong>, <strong>Suggest edit</strong>, <strong>Dismiss</strong>. Comment has the orange outline, and the card reads: "You can comment on a document yourself: select the text, and this bar appears. A sentence is selected for you here. Suggest edit proposes new wording instead, to accept or reject later. Press Comment."
+      </p>
+      {shot('media/v2_tutorial_comment.png', 'Review and revise, step 4: a sentence of the example draft selected, the bar with Comment, Suggest edit and Dismiss, Comment outlined in orange, and the step card', 'Review and revise, step 4: the sentence is selected for you, and Comment is outlined.', 1072)}
+      <p style={para}>
+        Press Comment, and the comment box already holds Maren's note: "Tighten this sentence; it runs long." Press <strong>Add comment</strong>, and the next card points to it in the margin: "Maren's comment is now in the margin with GrantOtter's notes. Each quotes the passage it is about." Then <strong>Resolve with GrantOtter</strong>: "Send the open comments to GrantOtter. It edits the draft and resolves what it could act on." After the recorded edit plays, a card points at History: "Every change is kept. Press History."
+      </p>
+
+      <h2 style={h2}>Where to find them</h2>
+      <p style={para}>
+        A new account is taken into Getting started on its first visit. Everyone else sees a card above the chat that reads "First time here, or want a refresher? Take a short practice run." with <strong>See the tutorials</strong> and <strong>Not now</strong>. The tutorials are always in the account menu, bottom left, under <strong>Tutorials</strong>. They need a computer-sized screen.
+      </p>
+
+      <h2 style={h2}>Try it</h2>
+      <p style={{ ...para, margin: '0 0 32px' }}>
+        Open <a href="https://app.grantotter.com" target="_blank" rel="noopener" style={link}>app.grantotter.com</a> and take the first practice run, Getting started. Its last card says what you just did and offers <strong>Build my profile</strong> (or <strong>Back to my work</strong> if you already have one) and <strong>More tutorials</strong>.
+      </p>
+
+      {ending}
+    </>
+  );
 }
 
 function PostContent_009() {

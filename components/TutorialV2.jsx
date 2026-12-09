@@ -123,6 +123,12 @@ function TutorialV2({ setRoute }) {
           <p style={{fontSize:15, color:'var(--muted)', maxWidth:560, lineHeight:1.6, marginBottom:36}}>
             GrantOtter is chat-first now — describe your work and the assistant takes it from there: your profile, your grant matches, your team, your documents. Here's how it works, step by step.
           </p>
+          <div style={{maxWidth:560, marginTop:-12, marginBottom:12}}>
+            <BannerV2>
+              <strong>Prefer to practice first?</strong>{' '} The same steps can be practiced inside the app on an example project: six short practice runs, one step at a time, and nothing is sent or saved. Find them under <strong style={{color:'var(--teal-deep)'}}>Tutorials</strong> in the account menu (bottom left).{' '}
+              <a href="#blog/practice-runs" style={{color:'var(--teal-deep)', fontWeight:600}}>About the practice runs →</a>
+            </BannerV2>
+          </div>
           <div style={{display:'flex', gap:6, flexWrap:'wrap'}}>
             {toc.map(([label, href, color]) => (
               <a key={href} href={href} className={`tag ${color}`} style={{cursor:'pointer', textDecoration:'none', fontSize:10}}

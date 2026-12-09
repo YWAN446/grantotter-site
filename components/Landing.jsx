@@ -5,6 +5,13 @@ const { useState: useStateL } = React;
 const UPDATES = [
   {
     tag: 'New',
+    title: 'Practice on an example first.',
+    desc: 'Six short practice runs inside GrantOtter: the real screen, an invented researcher’s project, one step at a time. Nothing is sent or saved.',
+    href: '#blog/practice-runs',
+    cta: 'Read the post',
+  },
+  {
+    tag: 'New',
     title: 'Deep draft. Deep review. Deep revise.',
     desc: 'The in-depth pass for your science documents: a whole draft with tables and figures, a review with sources, and a revision that checks every fact it keeps.',
     href: '#blog/deep-draft-review-revise',
