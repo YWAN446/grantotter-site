@@ -4,149 +4,137 @@
     <title>GrantOtter — Federal Funding Updates</title>
     <link>https://ywan446.github.io/grantotter-site/</link>
     <description>Aggregated weekly feed of grant opportunities and agency news from NIH, NSF, and DARPA.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 04:25:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:32:07 +0000</lastBuildDate>
     <item>
-      <title>NASA Invites Media to Boeing’s Starliner Launch</title>
-      <link>https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/</link>
-      <description>Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&amp;#8230;]</description>
-      <pubDate>Mon, 14 Dec 2026 21:57:22 +0000</pubDate>
+      <title>NASA Odyssey’s Final Images of Mars Show Cratered Landscape</title>
+      <link>https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/</link>
+      <description>For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of [&amp;#8230;]</description>
+      <pubDate>Mon, 21 Dec 2026 16:36:57 +0000</pubDate>
+      <source>NASA News</source>
+      <category>Mars Odyssey</category>
+      <category>Jet Propulsion Laboratory</category>
+      <category>Mars</category>
+      <category>Mars Exploration Program</category>
+    </item>
+    <item>
+      <title>NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior</title>
+      <link>https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/</link>
+      <description>Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.</description>
+      <pubDate>Mon, 21 Dec 2026 15:00:28 +0000</pubDate>
+      <source>NASA News</source>
+    </item>
+    <item>
+      <title>APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/</link>
+      <description>APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&amp;#8230;]</description>
+      <pubDate>Mon, 21 Dec 2026 05:05:00 +0000</pubDate>
+      <source>NASA News</source>
+    </item>
+    <item>
+      <title>APOD: 2026 December 20 – Solstice: A Year of California Sunsets</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/</link>
+      <description>APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&amp;#8230;]</description>
+      <pubDate>Sun, 20 Dec 2026 05:05:00 +0000</pubDate>
+      <source>NASA News</source>
+    </item>
+    <item>
+      <title>APOD: 2026 December 19 – Pinhole Panorama Solargraph</title>
+      <link>https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/</link>
+      <description>APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&amp;#8230;]</description>
+      <pubDate>Sat, 19 Dec 2026 05:05:00 +0000</pubDate>
+      <source>NASA News</source>
+    </item>
+    <item>
+      <title>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data</title>
+      <link>https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/</link>
+      <description>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&amp;#8230;]</description>
+      <pubDate>Sat, 19 Dec 2026 03:21:02 +0000</pubDate>
+      <source>NASA News</source>
+      <category>Revolutionary Vertical Lift Technology</category>
+      <category>Advanced Air Vehicles Program</category>
+      <category>Aeronautics Research Mission Directorate</category>
+    </item>
+    <item>
+      <title>Space Technology Early Stage Innovations Smallsat Technology Partnerships Released</title>
+      <link>https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/</link>
+      <description>The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled "Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”</description>
+      <pubDate>Fri, 18 Dec 2026 23:22:21 +0000</pubDate>
+      <source>NASA News</source>
+      <category>Small Spacecraft Technology Program</category>
+    </item>
+    <item>
+      <title>NASA-Supported Mission to Test Cryogenic Propellant Technologies</title>
+      <link>https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/</link>
+      <description>An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&amp;#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&amp;#160;Space in collaboration with NASA, [&amp;#8230;]</description>
+      <pubDate>Fri, 18 Dec 2026 20:21:49 +0000</pubDate>
+      <source>NASA News</source>
+      <category>Research and Technology Mission Directorate</category>
+      <category>General</category>
+      <category>Glenn Research Center</category>
+      <category>Marshall Space Flight Center</category>
+      <category>Space Technology Mission Directorate</category>
+      <category>Technology</category>
+      <category>Technology for Space Travel</category>
+    </item>
+    <item>
+      <title>NASA Takes Quantum Communications to Skies</title>
+      <link>https://www.nasa.gov/aeronautics/quantum-communications-first/</link>
+      <description>In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&amp;#8230;]</description>
+      <pubDate>Fri, 18 Dec 2026 19:22:10 +0000</pubDate>
+      <source>NASA News</source>
+      <category>Aeronautics</category>
+      <category>Advanced Air Vehicles Program</category>
+      <category>Aeronautics Research Mission Directorate</category>
+      <category>Ames Research Center</category>
+      <category>Armstrong Flight Research Center</category>
+      <category>Flight Demonstrations and Capabilities</category>
+      <category>Glenn Research Center</category>
+      <category>Integrated Aviation Systems Program</category>
+      <category>Research and Technology Mission Directorate</category>
+    </item>
+    <item>
+      <title>Space Station Festivities</title>
+      <link>https://www.nasa.gov/image-article/space-station-festivities/</link>
+      <description>NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&amp;#8217;s Unity module on Dec. 14, 2026. Image credit: NASA</description>
+      <pubDate>Fri, 18 Dec 2026 17:10:13 +0000</pubDate>
       <source>NASA News</source>
       <category>International Space Station (ISS)</category>
-      <category>Kennedy Space Center</category>
-      <category>Missions</category>
     </item>
     <item>
-      <title>Cyclones Spinning in Opposite Directions</title>
-      <link>https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/</link>
-      <description>The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&amp;#8230;]</description>
-      <pubDate>Mon, 14 Dec 2026 19:08:48 +0000</pubDate>
-      <source>NASA News</source>
-      <category>Earth</category>
-      <category>Extreme Weather Events</category>
-    </item>
-    <item>
-      <title>Podcast: Programming nanoparticles to build new materials</title>
-      <link>https://www.nsf.gov/news/podcast-programming-nanoparticles-build-new-materials</link>
-      <description>U.S. National Science Foundation-supported researcher Rob Macfarlane discusses how his lab is advancing nanoparticles for next-generation materials...</description>
-      <pubDate>Mon, 14 Dec 2026 16:23:11 +0000</pubDate>
-      <source>NSF News</source>
-    </item>
-    <item>
-      <title>Mark Your Calendars: Winter 2027 NIH National Advisory Council or Board (NACs) Meetings</title>
-      <link>https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/12/mark-your-calendars-winter-2027-nih-national-advisory-council-or-board-nacs-meetings</link>
-      <description>Here, we are sharing upcoming winter NIH National Advisory Council or Board (NAC) meetings for your awareness.</description>
-      <pubDate>Mon, 14 Dec 2026 15:43:57 +0000</pubDate>
+      <title>Keeping eRA Commons Secure: New 120-Day Inactivity Policy Takes Effect January 28, 2027</title>
+      <link>https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/12/keeping-era-commons-secure-new-120-day-inactivity-policy-takes-effect-january-28-2027</link>
+      <description>To safeguard sensitive data and ensure alignment with federal cybersecurity standards, eRA is rolling out a new inactivity policy for eRA Commons accounts on January 28, 2027.</description>
+      <pubDate>Fri, 18 Dec 2026 15:39:50 +0000</pubDate>
       <source>NIH Extramural Nexus</source>
       <category>Top Stories&gt;</category>
     </item>
     <item>
-      <title>NASA Data to Discovery Challenge</title>
-      <link>https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/</link>
-      <description>The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.</description>
-      <pubDate>Mon, 14 Dec 2026 14:44:48 +0000</pubDate>
-      <source>NASA News</source>
-      <category>Prizes, Challenges, and Crowdsourcing Program</category>
-      <category>Center of Excellence for Collaborative Innovation (CoECI)</category>
-      <category>CoECI News</category>
-      <category>Get Involved</category>
-      <category>Open Science Data Repository (OSDR)</category>
-      <category>Opportunities to Contribute to NASA Missions &amp; Get Involved</category>
-      <category>Prizes, Challenges, &amp; Crowdsourcing News</category>
+      <title>Users Are Not Permitted to Connect to the eRA System from Designated Countries of Concern</title>
+      <link>http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html</link>
+      <description>Notice NOT-OD-27-020 from the NIH Guide for Grants and Contracts</description>
+      <pubDate>Fri, 18 Dec 2026 06:48:22 +0000</pubDate>
+      <source>NIH Guide</source>
     </item>
     <item>
-      <title>APOD: 2026 December 14 – Wings of the Seagull Nebula</title>
-      <link>https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</link>
-      <description>APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the [&amp;#8230;]</description>
-      <pubDate>Mon, 14 Dec 2026 05:05:00 +0000</pubDate>
-      <source>NASA News</source>
-      <category>APOD</category>
+      <title>DARPA Lift Challenge doubles the stakes</title>
+      <link>https://www.darpa.mil/news/2026/lift-challenge-2-prizes</link>
+      <description>$13 million in prizes to revolutionize vertical-lift aviation.</description>
+      <pubDate>Wed, 16 Dec 2026 19:08:24 +0000</pubDate>
+      <source>DARPA News</source>
     </item>
     <item>
-      <title>Record Heat in California’s Coastal Waters</title>
-      <link>https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</link>
-      <description>El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.</description>
-      <pubDate>Mon, 14 Dec 2026 05:01:00 +0000</pubDate>
-      <source>NASA News</source>
-      <category>Earth Observatory</category>
-      <category>El Niño - Southern Oscillation</category>
-      <category>Ocean Temperature</category>
-    </item>
-    <item>
-      <title>Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year</title>
-      <link>https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/</link>
-      <description>The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&amp;#160; Kazakhstan [&amp;#8230;]</description>
-      <pubDate>Sun, 13 Dec 2026 16:59:26 +0000</pubDate>
-      <source>NASA News</source>
-      <category>Artemis Accords</category>
-      <category>Office of International and Interagency Relations (OIIR)</category>
-    </item>
-    <item>
-      <title>APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/</link>
-      <description>APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&amp;#8230;]</description>
-      <pubDate>Sun, 13 Dec 2026 05:05:00 +0000</pubDate>
-      <source>NASA News</source>
-      <category>APOD</category>
-    </item>
-    <item>
-      <title>APOD: 2026 December 12 – Phaethon’s Brood</title>
-      <link>https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/</link>
-      <description>APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon&amp;#8217;s Brood Explanation: [&amp;#8230;]</description>
-      <pubDate>Sat, 12 Dec 2026 05:05:00 +0000</pubDate>
-      <source>NASA News</source>
-      <category>APOD</category>
-    </item>
-    <item>
-      <title>Historical Wind Tunnel Gallery</title>
-      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/</link>
-      <description>BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of [&amp;#8230;]</description>
-      <pubDate>Fri, 11 Dec 2026 19:22:28 +0000</pubDate>
-      <source>NASA News</source>
-      <category>Beginners Guide to Aeronautics</category>
-    </item>
-    <item>
-      <title>NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile</title>
-      <link>https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile</link>
-      <description>The U.S. Department of Energy (DOE) and the U.S. National Science Foundation (NSF) today announced the official inauguration of the NSF–DOE Vera C. Rubin Observatory at its mountaintop site...</description>
-      <pubDate>Fri, 11 Dec 2026 19:01:11 +0000</pubDate>
-      <source>NSF News</source>
-    </item>
-    <item>
-      <title>RFI: Maritime MASCAL</title>
+      <title>Altered B</title>
       <link>https://www.darpa.mil/work-with-us/opportunities</link>
-      <description>&lt;p&gt;BTO is soliciting input from industry, academia, government laboratories, and non-traditional performers regarding advanced technologies that could transform response to maritime mass casualty events. | &lt;a href="https://www.darpa.mil/about/offices/bto"&gt;See BTO&lt;/a&gt;&lt;/p&gt;</description>
-      <pubDate>Fri, 11 Dec 2026 18:07:10 +0000</pubDate>
+      <description>&lt;p&gt;DARPA is soliciting innovative solutions to advance the science of altermagnetism, a recently discovered magnetic ordering, toward groundbreaking capabilities for warfighters and civilians. | &lt;a href="https://www.darpa.mil/research/programs/altered-b"&gt;See Program&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 12:45:38 +0000</pubDate>
       <source>DARPA Opportunities</source>
     </item>
     <item>
-      <title>Basic Object Motion</title>
-      <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/</link>
-      <description>BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object&amp;#160;translates, or changes&amp;#160;location, from one point to another. And an object&amp;#160;rotates, or changes its&amp;#160;attitude. In general, the motion of any object involves [&amp;#8230;]</description>
-      <pubDate>Fri, 11 Dec 2026 17:05:34 +0000</pubDate>
-      <source>NASA News</source>
-      <category>Beginners Guide to Aeronautics</category>
-      <category>Aeronautics STEM</category>
-    </item>
-    <item>
-      <title>NSF awards funding to expand student and educator participation in Presidential SI Challenge</title>
-      <link>https://www.nsf.gov/news/nsf-awards-funding-expand-student-educator-participation</link>
-      <description>The U.S. National Science Foundation today announced more than $2.4 million in supplemental funding to 27 existing NSF awardees to support participation in the nationwide Presidential SI Challenge...</description>
-      <pubDate>Thu, 10 Dec 2026 14:00:06 +0000</pubDate>
-      <source>NSF News</source>
-    </item>
-    <item>
-      <title>Podcast: 3D printing is about to go beyond plastic</title>
-      <link>https://www.nsf.gov/news/podcast-3d-printing-about-go-beyond-plastic</link>
-      <description>NSF-supported researcher Ryan Truby discusses a new additive manufacturing technique and how it is converging with materials design in applications including soft robotics...</description>
-      <pubDate>Wed, 09 Dec 2026 18:22:20 +0000</pubDate>
-      <source>NSF News</source>
-    </item>
-    <item>
-      <title>NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work</title>
-      <link>https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national</link>
-      <description>The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly...</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:06 +0000</pubDate>
-      <source>NSF News</source>
+      <title>Turning up the power with AMPED</title>
+      <link>https://www.darpa.mil/news/2026/turning-up-power-amped</link>
+      <description>DARPA program seeks to overcome fundamental limitations in chip-scale lasers.</description>
+      <pubDate>Tue, 15 Dec 2026 18:08:34 +0000</pubDate>
+      <source>DARPA News</source>
     </item>
   </channel>
 </rss>
